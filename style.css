@@ -78,7 +78,7 @@ button.card .go{color:var(--soft)}
 .card.feat{flex-direction:row;flex-wrap:wrap}
 .feat .thumb{flex:1 0 170px;max-width:100%;height:auto;min-height:170px;border-bottom:0;box-shadow:inset -3px 0 0 var(--ink),inset 0 -3px 0 var(--ink)}
 .feat .body{flex:999 1 220px;gap:8px;padding:18px 20px}
-.feat .name{font-size:28px;line-height:1.1}
+.feat .name{font-size:clamp(20px,2.3vw,28px);line-height:1.1}
 .feat .desc{font-size:16px;line-height:1.45}
 .feat .go{font-size:15px}
 .kicker{font:400 12px/1.4 var(--pixel);color:var(--soft)}
